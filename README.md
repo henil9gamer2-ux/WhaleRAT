@@ -77,6 +77,24 @@
 
 ## 🚀 Installation
 
+<div align="center">
+
+<a href="https://t.me/weirdohub/23" target="_blank" title="Watch Installation Video">
+  <img src="images/install-preview.jpg" alt="WhaleRAT Setup Tutorial" width="900" style="border-radius: 8px; border: 1px solid #333;">
+</a>
+
+<br><br>
+
+<a href="https://t.me/weirdohub/23" target="_blank">
+  <img src="https://img.shields.io/badge/▶_WATCH_INSTALLATION_VIDEO-0088cc?style=for-the-badge&logo=telegram&logoColor=white" alt="Watch Installation Video"/>
+</a>
+
+<p align="center">
+  <sub>📺 Click the preview or button above to watch the full installation video on Telegram</sub>
+</p>
+
+</div>
+
 ### 1. Fork the Repository
 
 1. Click the **Fork** button at the top-right of [zidhuxdev/WhaleRAT](https://github.com/zidhuxdev/WhaleRAT) to create a copy of this repository in your own GitHub account.
