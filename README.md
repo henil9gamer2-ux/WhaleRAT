@@ -22,24 +22,6 @@
 1. **Telegram Bot** — issue commands, receive data, and get real-time alerts directly inside Telegram.
 2. **Web Dashboard** — a full-featured browser-based UI for managing multiple devices simultaneously, viewing live feeds, logs, galleries, and more.
 
-
----
-
-## 🎥 Demo Video
-
-<div align="center">
-
-<a href="http://cdn.zidhuxd.com/whaleratdemo.mp4" target="_blank" title="Click to Watch Full Video with Audio">
-  <img src="images/demo-preview.gif" alt="WhaleRAT Live Demonstration" width="900" style="border-radius: 8px; border: 1px solid #333;">
-</a>
-
-<br><br>
-
-<a href="http://cdn.zidhuxd.com/whaleratdemo.mp4" target="_blank">
-  <img src="https://img.shields.io/badge/▶_PLAY_FULL_DEMO_(WITH_SOUND)-c0392b?style=for-the-badge&logo=youtube&logoColor=white" alt="Play Full Demo Video with Sound"/>
-</a>
-</div>
-
 ---
 
 ## ✨ Features
@@ -161,7 +143,7 @@ The APK needs to point to **your** Railway URL before you install it on a device
 
    ```json
    {
-     "server_url": "https://whalerat-production.up.railway.app/",
+     "server_url": "Your-Server-URL-From-RAILWAY.COM",
      "webview_url": "https://google.com/"
    }
    ```
